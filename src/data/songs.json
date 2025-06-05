@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "title": "千本桜",
+    "artist": "黒うさP",
+    "era": "legend",
+    "year": 2011,
+    "thumbnail": "/images/senbonzakura.jpg"
+  },
+  {
+    "id": 2,
+    "title": "みくみくにしてあげる♪",
+    "artist": "ika",
+    "era": "legend",
+    "year": 2007,
+    "thumbnail": "/images/mikumiku.jpg"
+  },
+  {
+    "id": 3,
+    "title": "ワールドイズマイン",
+    "artist": "ryo",
+    "era": "legend",
+    "year": 2008,
+    "thumbnail": "/images/worldismine.jpg"
+  },
+  {
+    "id": 4,
+    "title": "メルト",
+    "artist": "ryo",
+    "era": "legend",
+    "year": 2007,
+    "thumbnail": "/images/melt.jpg"
+  },
+  {
+    "id": 5,
+    "title": "炉心融解",
+    "artist": "iroha",
+    "era": "legend",
+    "year": 2008,
+    "thumbnail": "/images/roshin.jpg"
+  },
+  {
+    "id": 6,
+    "title": "裏表ラバーズ",
+    "artist": "wowaka",
+    "era": "legend",
+    "year": 2009,
+    "thumbnail": "/images/uraomote.jpg"
+  },
+  {
+    "id": 7,
+    "title": "ローリンガール",
+    "artist": "wowaka",
+    "era": "legend",
+    "year": 2010,
+    "thumbnail": "/images/rolling.jpg"
+  },
+  {
+    "id": 8,
+    "title": "マトリョシカ",
+    "artist": "ハチ",
+    "era": "legend",
+    "year": 2010,
+    "thumbnail": "/images/matryoshka.jpg"
+  },
+  {
+    "id": 9,
+    "title": "パンダヒーロー",
+    "artist": "ハチ",
+    "era": "legend",
+    "year": 2011,
+    "thumbnail": "/images/pandahero.jpg"
+  },
+  {
+    "id": 10,
+    "title": "悪ノ娘",
+    "artist": "mothy",
+    "era": "legend",
+    "year": 2008,
+    "thumbnail": "/images/akunomusume.jpg"
+  },
+  {
+    "id": 11,
+    "title": "悪ノ召使",
+    "artist": "mothy",
+    "era": "legend",
+    "year": 2008,
+    "thumbnail": "/images/akunoshitsuji.jpg"
+  },
+  {
+    "id": 12,
+    "title": "magnet",
+    "artist": "minato",
+    "era": "legend",
+    "year": 2009,
+    "thumbnail": "/images/magnet.jpg"
+  },
+  {
+    "id": 13,
+    "title": "カゲロウデイズ",
+    "artist": "じん",
+    "era": "golden",
+    "year": 2012,
+    "thumbnail": "/images/kagerou.jpg"
+  },
+  {
+    "id": 14,
+    "title": "如月アテンション",
+    "artist": "じん",
+    "era": "golden",
+    "year": 2012,
+    "thumbnail": "/images/kisaragi.jpg"
+  },
+  {
+    "id": 15,
+    "title": "ロストワンの号哭",
+    "artist": "Neru",
+    "era": "golden",
+    "year": 2013,
+    "thumbnail": "/images/lostone.jpg"
+  },
+  {
+    "id": 16,
+    "title": "脱法ロック",
+    "artist": "Neru",
+    "era": "golden",
+    "year": 2014,
+    "thumbnail": "/images/datsuhou.jpg"
+  },
+  {
+    "id": 17,
+    "title": "シャルル",
+    "artist": "バルーン",
+    "era": "golden",
+    "year": 2016,
+    "thumbnail": "/images/charles.jpg"
+  },
+  {
+    "id": 18,
+    "title": "砂の惑星",
+    "artist": "ハチ",
+    "era": "golden",
+    "year": 2017,
+    "thumbnail": "/images/suna.jpg"
+  },
+  {
+    "id": 19,
+    "title": "ドーナツホール",
+    "artist": "ハチ",
+    "era": "golden",
+    "year": 2014,
+    "thumbnail": "/images/donut.jpg"
+  },
+  {
+    "id": 20,
+    "title": "ゴーストルール",
+    "artist": "DECO*27",
+    "era": "golden",
+    "year": 2016,
+    "thumbnail": "/images/ghost.jpg"
+  },
+  {
+    "id": 21,
+    "title": "ヒビカセ",
+    "artist": "れるりり",
+    "era": "golden",
+    "year": 2014,
+    "thumbnail": "/images/hibikase.jpg"
+  },
+  {
+    "id": 22,
+    "title": "妄想税",
+    "artist": "DECO*27",
+    "era": "golden",
+    "year": 2017,
+    "thumbnail": "/images/mousou.jpg"
+  },
+  {
+    "id": 23,
+    "title": "アスノヨゾラ哨戒班",
+    "artist": "Orangestar",
+    "era": "golden",
+    "year": 2014,
+    "thumbnail": "/images/asunoyozora.jpg"
+  },
+  {
+    "id": 24,
+    "title": "快晴",
+    "artist": "Orangestar",
+    "era": "golden",
+    "year": 2014,
+    "thumbnail": "/images/kaisei.jpg"
+  },
+  {
+    "id": 25,
+    "title": "からくりピエロ",
+    "artist": "40mP",
+    "era": "golden",
+    "year": 2011,
+    "thumbnail": "/images/karakuri.jpg"
+  },
+  {
+    "id": 26,
+    "title": "ロキ",
+    "artist": "みきとP",
+    "era": "edm",
+    "year": 2018,
+    "thumbnail": "/images/loki.jpg"
+  },
+  {
+    "id": 27,
+    "title": "劣等上等",
+    "artist": "Giga & れをる",
+    "era": "edm",
+    "year": 2017,
+    "thumbnail": "/images/rettou.jpg"
+  },
+  {
+    "id": 28,
+    "title": "ビターチョコデコレーション",
+    "artist": "syudou",
+    "era": "edm",
+    "year": 2019,
+    "thumbnail": "/images/bitter.jpg"
+  },
+  {
+    "id": 29,
+    "title": "テオ",
+    "artist": "Omoi",
+    "era": "edm",
+    "year": 2016,
+    "thumbnail": "/images/teo.jpg"
+  },
+  {
+    "id": 30,
+    "title": "フィクサー",
+    "artist": "ぬゆり",
+    "era": "edm",
+    "year": 2019,
+    "thumbnail": "/images/fixer.jpg"
+  },
+  {
+    "id": 31,
+    "title": "ダンスロボットダンス",
+    "artist": "ナユタン星人",
+    "era": "edm",
+    "year": 2017,
+    "thumbnail": "/images/dance.jpg"
+  },
+  {
+    "id": 32,
+    "title": "惑星ループ",
+    "artist": "ナユタン星人",
+    "era": "edm",
+    "year": 2016,
+    "thumbnail": "/images/wakusei.jpg"
+  },
+  {
+    "id": 33,
+    "title": "ヒバナ",
+    "artist": "DECO*27",
+    "era": "edm",
+    "year": 2019,
+    "thumbnail": "/images/hibana.jpg"
+  },
+  {
+    "id": 34,
+    "title": "乙女解剖",
+    "artist": "DECO*27",
+    "era": "edm",
+    "year": 2019,
+    "thumbnail": "/images/otome.jpg"
+  },
+  {
+    "id": 35,
+    "title": "だれかの心臓になれたなら",
+    "artist": "ユリイ・カノン",
+    "era": "edm",
+    "year": 2017,
+    "thumbnail": "/images/dareka.jpg"
+  },
+  {
+    "id": 36,
+    "title": "ベノム",
+    "artist": "かいりきベア",
+    "era": "edm",
+    "year": 2018,
+    "thumbnail": "/images/venom.jpg"
+  },
+  {
+    "id": 37,
+    "title": "アンノウン・マザーグース",
+    "artist": "wowaka",
+    "era": "edm",
+    "year": 2017,
+    "thumbnail": "/images/unknown.jpg"
+  },
+  {
+    "id": 38,
+    "title": "グッバイ宣言",
+    "artist": "Chinozo",
+    "era": "edm",
+    "year": 2019,
+    "thumbnail": "/images/goodbye.jpg"
+  },
+  {
+    "id": 39,
+    "title": "KING",
+    "artist": "Kanaria",
+    "era": "tiktok",
+    "year": 2020,
+    "thumbnail": "/images/king.jpg"
+  },
+  {
+    "id": 40,
+    "title": "エンヴィーベイビー",
+    "artist": "Kanaria",
+    "era": "tiktok",
+    "year": 2021,
+    "thumbnail": "/images/envy.jpg"
+  },
+  {
+    "id": 41,
+    "title": "フォニイ",
+    "artist": "ツミキ",
+    "era": "tiktok",
+    "year": 2021,
+    "thumbnail": "/images/phony.jpg"
+  },
+  {
+    "id": 42,
+    "title": "ヴァンパイア",
+    "artist": "DECO*27",
+    "era": "tiktok",
+    "year": 2021,
+    "thumbnail": "/images/vampire.jpg"
+  },
+  {
+    "id": 43,
+    "title": "トンデモワンダーズ",
+    "artist": "sasakure.UK",
+    "era": "tiktok",
+    "year": 2020,
+    "thumbnail": "/images/tondemo.jpg"
+  },
+  {
+    "id": 44,
+    "title": "神っぽいな",
+    "artist": "ピノキオピー",
+    "era": "tiktok",
+    "year": 2021,
+    "thumbnail": "/images/kamippoi.jpg"
+  },
+  {
+    "id": 45,
+    "title": "ラヴィット",
+    "artist": "ピノキオピー",
+    "era": "tiktok",
+    "year": 2022,
+    "thumbnail": "/images/loveit.jpg"
+  },
+  {
+    "id": 46,
+    "title": "酔いどれ知らず",
+    "artist": "Kanaria",
+    "era": "tiktok",
+    "year": 2022,
+    "thumbnail": "/images/yoidore.jpg"
+  },
+  {
+    "id": 47,
+    "title": "チューリングラブ",
+    "artist": "ナナヲアカリ",
+    "era": "tiktok",
+    "year": 2020,
+    "thumbnail": "/images/turing.jpg"
+  },
+  {
+    "id": 48,
+    "title": "うっせぇわ",
+    "artist": "syudou",
+    "era": "tiktok",
+    "year": 2020,
+    "thumbnail": "/images/usseewa.jpg"
+  },
+  {
+    "id": 49,
+    "title": "可愛くなりたい",
+    "artist": "HoneyWorks",
+    "era": "tiktok",
+    "year": 2021,
+    "thumbnail": "/images/kawaii.jpg"
+  },
+  {
+    "id": 50,
+    "title": "シンデレラ",
+    "artist": "DECO*27",
+    "era": "tiktok",
+    "year": 2022,
+    "thumbnail": "/images/cinderella.jpg"
+  }
+]
