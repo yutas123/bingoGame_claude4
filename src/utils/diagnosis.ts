@@ -80,7 +80,7 @@ export const getDiagnosisResult = (stats: EraStats): DiagnosisResult => {
     type: 'balanced',
     title: 'バランス型ボカロファン',
     description: 'あらゆる世代のボカロ曲を幅広く知っている、真のボカロ愛好家！新旧問わず良い音楽を見つける才能がありますね🎶',
-    percentage: Math.round((total / 50) * 100),
+    percentage: Math.round((total / 5) * 100),
     color: 'from-green-400 to-blue-500',
     icon: '🎵'
   };

@@ -17,9 +17,9 @@ const App: React.FC = () => {
   const [result, setResult] = useState<DiagnosisResult | null>(null);
 
   useEffect(() => {
-    // 楽曲データをシャッフルして設定
+    // 楽曲データをシャッフルして設定（最初の5曲のみ使用）
     const shuffledSongs = shuffleArray(songsData as Song[]);
-    setSongs(shuffledSongs);
+    setSongs(shuffledSongs.slice(0, 5));
   }, []);
 
   const handleStart = () => {
@@ -56,9 +56,9 @@ const App: React.FC = () => {
     setCurrentSongIndex(0);
     setAnswers([]);
     setResult(null);
-    // 楽曲を再シャッフル
+    // 楽曲を再シャッフル（最初の5曲のみ使用）
     const shuffledSongs = shuffleArray(songsData as Song[]);
-    setSongs(shuffledSongs);
+    setSongs(shuffledSongs.slice(0, 5));
   };
 
   return (
