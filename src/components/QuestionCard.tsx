@@ -1,5 +1,5 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React, { useState } from 'react';
+import { motion, useMotionValue, useTransform } from 'framer-motion';
 import { Song } from '../types';
 
 interface QuestionCardProps {
@@ -15,6 +15,24 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
   totalSongs,
   onAnswer,
 }) => {
+  const [exitX, setExitX] = useState(0);
+  const x = useMotionValue(0);
+  const rotate = useTransform(x, [-200, 200], [-25, 25]);
+  const opacity = useTransform(x, [-200, -150, 0, 150, 200], [0, 1, 1, 1, 0]);
+
+  const handleDragEnd = (event: any, info: any) => {
+    const threshold = 100;
+    
+    if (info.offset.x > threshold) {
+      // 右スワイプ - 知ってる
+      setExitX(200);
+      onAnswer(true);
+    } else if (info.offset.x < -threshold) {
+      // 左スワイプ - 知らない
+      setExitX(-200);
+      onAnswer(false);
+    }
+  };
   return (
     <div className="min-h-screen flex items-center justify-center p-4">
       <motion.div
@@ -50,11 +68,34 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
 
         {/* 楽曲カード */}
         <motion.div
+          style={{ x, rotate, opacity }}
+          drag="x"
+          dragConstraints={{ left: 0, right: 0 }}
+          onDragEnd={handleDragEnd}
+          animate={exitX !== 0 ? { x: exitX } : { x: 0 }}
           initial={{ scale: 0.9, opacity: 0 }}
-          animate={{ scale: 1, opacity: 1 }}
+          whileInView={{ scale: 1, opacity: 1 }}
+          exit={{ x: exitX, opacity: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="card-gradient rounded-3xl p-6 mb-6 card-shadow"
+          className="card-gradient rounded-3xl p-6 mb-6 card-shadow cursor-grab active:cursor-grabbing relative"
         >
+          {/* スワイプインジケーター */}
+          <motion.div
+            style={{
+              opacity: useTransform(x, [0, 100], [0, 1])
+            }}
+            className="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold"
+          >
+            知ってる！
+          </motion.div>
+          <motion.div
+            style={{
+              opacity: useTransform(x, [0, -100], [0, 1])
+            }}
+            className="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold"
+          >
+            知らない
+          </motion.div>
           {/* サムネイル */}
           <div className="w-full h-48 bg-gradient-to-br from-pastel-pink/30 to-pastel-blue/30 rounded-2xl mb-4 flex items-center justify-center overflow-hidden">
             <motion.div
@@ -101,32 +142,45 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
           </p>
         </motion.div>
 
-        {/* 回答ボタン */}
+        {/* スワイプ操作説明 */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.6 }}
-          className="space-y-4"
+          className="flex justify-between items-center px-4"
         >
-          <motion.button
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            onClick={() => onAnswer(true)}
-            className="w-full bg-gradient-to-r from-pastel-pink to-pastel-purple text-white font-semibold py-4 px-6 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-lg"
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.5, delay: 0.7 }}
+            className="flex items-center space-x-2"
           >
-            <span className="mr-2">✨</span>
-            知ってる！
-          </motion.button>
+            <div className="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center">
+              <span className="text-white text-sm">←</span>
+            </div>
+            <span className="text-white/80 text-sm">知らない</span>
+          </motion.div>
 
-          <motion.button
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            onClick={() => onAnswer(false)}
-            className="w-full bg-gray-400 hover:bg-gray-500 text-white font-semibold py-4 px-6 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-lg"
+          <motion.div
+            initial={{ opacity: 0, scale: 0 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5, delay: 0.8 }}
+            className="text-white/60 text-xs"
           >
-            <span className="mr-2">🤔</span>
-            知らない
-          </motion.button>
+            カードをスワイプ
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.5, delay: 0.7 }}
+            className="flex items-center space-x-2"
+          >
+            <span className="text-white/80 text-sm">知ってる</span>
+            <div className="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center">
+              <span className="text-white text-sm">→</span>
+            </div>
+          </motion.div>
         </motion.div>
 
         {/* スキップヒント */}
